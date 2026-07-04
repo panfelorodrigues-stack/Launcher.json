@@ -1,0 +1,11 @@
+{
+	"Version": "1.00",
+	"FileList": "http://26.128.130.5/dayz/filelist.json",
+	"FileDelete": "http://26.128.130.5/dayz/filedelete.json",
+	"DownloadUpdate": "http://26.128.130.5/dayz/game/",
+	"News": [
+		"https://i.pinimg.com/originals/1f/71/0a/1f710a3f4dfeef107bea683d78a63004.jpg",
+		"https://i.pinimg.com/originals/1f/71/0a/1f710a3f4dfeef107bea683d78a63004.jpg",
+		"https://i.pinimg.com/originals/1f/71/0a/1f710a3f4dfeef107bea683d78a63004.jpg"
+	]
+}
